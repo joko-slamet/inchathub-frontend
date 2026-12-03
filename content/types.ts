@@ -126,6 +126,13 @@ export interface SiteContent {
     heading: string;
     subheading: string;
   };
+  privacy: {
+    heading: string;
+    subheading: string;
+    lastUpdated: string;
+    intro: string[];
+    sections: { title: string; paragraphs: string[] }[];
+  };
   promo: {
     eyebrow: string;
     titleMain: string;
@@ -255,6 +262,7 @@ export interface SiteContent {
     websiteHref: string;
     contactLabel: string;
     navLabel: string;
+    privacyLabel: string;
     copyright: string;
   };
 }

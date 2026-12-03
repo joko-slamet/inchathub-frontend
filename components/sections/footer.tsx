@@ -114,7 +114,15 @@ export function Footer({
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-line pt-6 sm:flex-row sm:items-center">
-          <p className="text-xs text-slate">{content.copyright}</p>
+          <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-4">
+            <p className="text-xs text-slate">{content.copyright}</p>
+            <Link
+              href="/privacy-policy"
+              className="text-xs text-slate transition-colors hover:text-signal"
+            >
+              {content.privacyLabel}
+            </Link>
+          </div>
           <LocaleSwitcher />
         </div>
       </div>

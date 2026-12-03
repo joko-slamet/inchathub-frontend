@@ -178,6 +178,89 @@ export const id: SiteContent = {
     subheading: "Penawaran spesial yang sedang berlangsung untuk paket ChatHub Anda.",
   },
 
+  privacy: {
+    heading: "Kebijakan Privasi",
+    subheading: "Komitmen PT Chat Hub Indonesia untuk melindungi dan menghormati data pribadi Anda.",
+    lastUpdated: "Terakhir diperbarui: 3 Desember 2026",
+    intro: [
+      "Kebijakan Privasi ini menjelaskan bagaimana PT Chat Hub Indonesia (\"ChatHub\", \"kami\") mengumpulkan, menggunakan, menyimpan, dan melindungi informasi pribadi Anda saat Anda mengakses situs web, aplikasi, dan layanan kami.",
+      "Dengan mengakses atau menggunakan layanan ChatHub, Anda menyetujui praktik yang dijelaskan dalam kebijakan ini. Kami mengimbau Anda membaca kebijakan ini dengan saksama sebelum menggunakan layanan kami.",
+    ],
+    sections: [
+      {
+        title: "1. Informasi yang Kami Kumpulkan",
+        paragraphs: [
+          "Kami mengumpulkan informasi yang Anda berikan secara langsung, seperti nama, alamat email, nomor telepon atau WhatsApp, nama perusahaan, dan pesan yang Anda kirimkan saat menghubungi kami, mendaftar uji coba, atau mengisi formulir.",
+          "Kami juga mengumpulkan data secara otomatis saat Anda menggunakan layanan, termasuk alamat IP, jenis perangkat, jenis browser, halaman yang dikunjungi, waktu akses, serta riwayat percakapan yang diproses melalui platform kami untuk keperluan operasional layanan.",
+        ],
+      },
+      {
+        title: "2. Bagaimana Kami Menggunakan Informasi",
+        paragraphs: [
+          "Informasi yang kami kumpulkan digunakan untuk menyediakan, mengoperasikan, dan memelihara layanan; memproses pendaftaran dan permintaan Anda; memberikan dukungan dan merespons pertanyaan; serta mengirimkan informasi terkait produk, pembaruan, dan promosi yang relevan.",
+          "Kami juga menggunakan informasi untuk menganalisis dan meningkatkan kualitas layanan, mendeteksi serta mencegah penyalahgunaan atau aktivitas ilegal, dan mematuhi kewajiban hukum yang berlaku.",
+        ],
+      },
+      {
+        title: "3. Dasar Hukum Pemrosesan Data",
+        paragraphs: [
+          "Kami memproses data pribadi berdasarkan persetujuan Anda, pelaksanaan perjanjian layanan, kewajiban hukum yang berlaku, serta kepentingan sah kami untuk menjalankan dan mengembangkan layanan, sepanjang hak dan kepentingan Anda tetap dilindungi.",
+        ],
+      },
+      {
+        title: "4. Berbagi Informasi dengan Pihak Ketiga",
+        paragraphs: [
+          "Kami tidak menjual data pribadi Anda. Kami dapat membagikan informasi kepada penyedia layanan pihak ketiga yang membantu kami mengoperasikan layanan, seperti penyedia infrastruktur cloud, penyedia layanan pesan, dan mitra pembayaran, dengan kewajiban menjaga kerahasiaan data.",
+          "Kami juga dapat mengungkapkan informasi apabila diwajibkan oleh hukum, peraturan, proses hukum, atau permintaan resmi dari otoritas yang berwenang.",
+        ],
+      },
+      {
+        title: "5. Cookies dan Teknologi Serupa",
+        paragraphs: [
+          "Situs kami menggunakan cookies dan teknologi serupa untuk mengingat preferensi Anda, menjaga sesi login, serta memahami bagaimana layanan digunakan sehingga kami dapat terus memperbaikinya.",
+          "Anda dapat mengatur browser untuk menolak cookies. Namun, menonaktifkan cookies tertentu dapat memengaruhi fungsi dan pengalaman Anda dalam menggunakan layanan kami.",
+        ],
+      },
+      {
+        title: "6. Penyimpanan dan Retensi Data",
+        paragraphs: [
+          "Data pribadi Anda disimpan pada server yang aman dan hanya selama diperlukan untuk memenuhi tujuan yang dijelaskan dalam kebijakan ini, termasuk untuk keperluan pemenuhan kewajiban hukum, penyelesaian sengketa, dan penegakan perjanjian.",
+        ],
+      },
+      {
+        title: "7. Keamanan Data",
+        paragraphs: [
+          "Kami menerapkan langkah-langkah keamanan teknis dan organisasi yang wajar untuk melindungi data pribadi Anda dari akses, pengungkapan, perubahan, atau penghancuran yang tidak sah. Meski demikian, tidak ada metode transmisi atau penyimpanan data di internet yang sepenuhnya aman, sehingga kami tidak dapat menjamin keamanan mutlak.",
+        ],
+      },
+      {
+        title: "8. Hak Anda atas Data Pribadi",
+        paragraphs: [
+          "Anda berhak mengakses, memperbaiki, memperbarui, atau meminta penghapusan data pribadi Anda. Anda juga berhak menolak atau membatasi pemrosesan tertentu, serta menarik kembali persetujuan yang sebelumnya Anda berikan.",
+          "Untuk menggunakan hak-hak tersebut, silakan menghubungi kami melalui kanal kontak yang tercantum di bawah. Kami akan merespons permintaan Anda sesuai ketentuan hukum yang berlaku.",
+        ],
+      },
+      {
+        title: "9. Privasi Anak",
+        paragraphs: [
+          "Layanan kami ditujukan untuk pelanggan bisnis dan tidak dirancang untuk digunakan oleh anak di bawah usia 18 tahun. Kami tidak dengan sengaja mengumpulkan data pribadi dari anak-anak. Jika Anda mengetahui adanya data anak yang kami simpan, silakan menghubungi kami agar dapat segera kami hapus.",
+        ],
+      },
+      {
+        title: "10. Perubahan atas Kebijakan Ini",
+        paragraphs: [
+          "Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk mencerminkan perubahan pada layanan kami atau ketentuan hukum yang berlaku. Versi terbaru akan selalu kami publikasikan di halaman ini beserta tanggal pembaruannya.",
+        ],
+      },
+      {
+        title: "11. Hubungi Kami",
+        paragraphs: [
+          "Jika Anda memiliki pertanyaan, keluhan, atau permintaan terkait Kebijakan Privasi ini dan pemrosesan data pribadi Anda, silakan hubungi kami melalui email support@inchathub.com atau sales@inchathub.com, atau kirimkan pesan melalui halaman Hubungi Kami.",
+        ],
+      },
+    ],
+  },
+
   promo: {
     eyebrow: "Promo Spesial",
     titleMain: "Penawaran Terbatas untuk",
@@ -581,6 +664,7 @@ export const id: SiteContent = {
     websiteHref: "https://www.inchathub.com",
     contactLabel: "Hubungi Kami →",
     navLabel: "Navigasi",
+    privacyLabel: "Kebijakan Privasi",
     copyright: `© ${new Date().getFullYear()} PT Chat Hub Indonesia. Seluruh hak cipta dilindungi.`,
   },
 };

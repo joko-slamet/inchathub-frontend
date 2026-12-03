@@ -177,6 +177,89 @@ export const en: SiteContent = {
     subheading: "Ongoing special offers for your ChatHub plan.",
   },
 
+  privacy: {
+    heading: "Privacy Policy",
+    subheading: "PT Chat Hub Indonesia's commitment to protecting and respecting your personal data.",
+    lastUpdated: "Last updated: December 3, 2026",
+    intro: [
+      "This Privacy Policy explains how PT Chat Hub Indonesia (\"ChatHub\", \"we\") collects, uses, stores, and protects your personal information when you access our website, applications, and services.",
+      "By accessing or using ChatHub's services, you agree to the practices described in this policy. We encourage you to read this policy carefully before using our services.",
+    ],
+    sections: [
+      {
+        title: "1. Information We Collect",
+        paragraphs: [
+          "We collect information you provide directly, such as your name, email address, phone or WhatsApp number, company name, and the messages you send when you contact us, sign up for a trial, or fill out a form.",
+          "We also collect data automatically as you use the service, including your IP address, device type, browser type, pages visited, access time, and conversation history processed through our platform for operational purposes.",
+        ],
+      },
+      {
+        title: "2. How We Use Information",
+        paragraphs: [
+          "The information we collect is used to provide, operate, and maintain the service; process your registration and requests; provide support and respond to inquiries; and send you relevant product information, updates, and promotions.",
+          "We also use the information to analyze and improve service quality, detect and prevent abuse or illegal activity, and comply with applicable legal obligations.",
+        ],
+      },
+      {
+        title: "3. Legal Basis for Processing Data",
+        paragraphs: [
+          "We process personal data based on your consent, the performance of our service agreement, applicable legal obligations, and our legitimate interest in operating and improving the service, insofar as your rights and interests remain protected.",
+        ],
+      },
+      {
+        title: "4. Sharing Information with Third Parties",
+        paragraphs: [
+          "We do not sell your personal data. We may share information with third-party service providers that help us operate the service, such as cloud infrastructure providers, messaging providers, and payment partners, under an obligation to keep the data confidential.",
+          "We may also disclose information where required by law, regulation, legal process, or an official request from a competent authority.",
+        ],
+      },
+      {
+        title: "5. Cookies and Similar Technologies",
+        paragraphs: [
+          "Our site uses cookies and similar technologies to remember your preferences, keep your login session active, and understand how the service is used so we can keep improving it.",
+          "You can configure your browser to reject cookies. However, disabling certain cookies may affect the functionality and your experience while using our services.",
+        ],
+      },
+      {
+        title: "6. Data Storage and Retention",
+        paragraphs: [
+          "Your personal data is stored on secure servers and only for as long as necessary to fulfill the purposes described in this policy, including to meet legal obligations, resolve disputes, and enforce agreements.",
+        ],
+      },
+      {
+        title: "7. Data Security",
+        paragraphs: [
+          "We apply reasonable technical and organizational security measures to protect your personal data from unauthorized access, disclosure, alteration, or destruction. That said, no method of transmitting or storing data over the internet is completely secure, so we cannot guarantee absolute security.",
+        ],
+      },
+      {
+        title: "8. Your Rights Over Personal Data",
+        paragraphs: [
+          "You have the right to access, correct, update, or request deletion of your personal data. You also have the right to object to or restrict certain processing, and to withdraw consent you previously gave.",
+          "To exercise these rights, please contact us through the channels listed below. We will respond to your request in accordance with applicable law.",
+        ],
+      },
+      {
+        title: "9. Children's Privacy",
+        paragraphs: [
+          "Our services are intended for business customers and are not designed for use by children under the age of 18. We do not knowingly collect personal data from children. If you become aware of any child data we hold, please contact us so we can delete it promptly.",
+        ],
+      },
+      {
+        title: "10. Changes to This Policy",
+        paragraphs: [
+          "We may update this Privacy Policy from time to time to reflect changes to our services or applicable legal requirements. The latest version will always be published on this page along with its update date.",
+        ],
+      },
+      {
+        title: "11. Contact Us",
+        paragraphs: [
+          "If you have questions, complaints, or requests regarding this Privacy Policy and how we process your personal data, please contact us at support@inchathub.com or sales@inchathub.com, or send us a message through the Contact Us page.",
+        ],
+      },
+    ],
+  },
+
   promo: {
     eyebrow: "Special Promo",
     titleMain: "Limited-Time Offers for",
@@ -580,6 +663,7 @@ export const en: SiteContent = {
     websiteHref: "https://www.inchathub.com",
     contactLabel: "Contact Us →",
     navLabel: "Navigation",
+    privacyLabel: "Privacy Policy",
     copyright: `© ${new Date().getFullYear()} PT Chat Hub Indonesia. All rights reserved.`,
   },
 };

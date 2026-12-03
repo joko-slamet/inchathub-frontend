@@ -57,6 +57,8 @@ export function useSiteSettingContent(base: SiteContent, locale: Locale): SiteCo
     // `trustBullets` existed would otherwise render an empty bullet row.
     closingCta: { ...base.closingCta, ...row.closingCta },
     faq: row.faq,
-    footer: row.footer,
+    // Same defensive merge as `problem` above — a DB row saved before
+    // `privacyLabel` existed would otherwise render an empty footer link.
+    footer: { ...base.footer, ...row.footer },
   };
 }
